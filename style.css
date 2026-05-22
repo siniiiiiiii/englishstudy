@@ -1,0 +1,504 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 60px;
+}
+
+/* ── Header ── */
+#header {
+  width: 100%;
+  background: #161616;
+  border-bottom: 1px solid #222;
+  padding: 24px 32px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.header-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #f0f0f0;
+  letter-spacing: -0.5px;
+}
+
+.header-date {
+  font-size: 11px;
+  color: #555;
+  letter-spacing: 1px;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+/* ── Situation Tabs ── */
+#situation-tabs {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  gap: 8px;
+  padding: 20px 20px 0;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  flex: 0 0 auto;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1.5px solid #2a2a2a;
+  background: transparent;
+  color: #666;
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: -0.3px;
+  font-family: inherit;
+}
+
+.tab-btn.active {
+  font-weight: 700;
+}
+
+/* ── Main Content ── */
+#main {
+  width: 100%;
+  max-width: 640px;
+  padding: 20px 20px 0;
+}
+
+/* ── Loading ── */
+#loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  gap: 16px;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2.5px solid #33333340;
+  border-top-color: #2563eb;
+  animation: spin 0.8s linear infinite;
+}
+
+.loading-text {
+  color: #555;
+  font-size: 13px;
+}
+
+/* ── Error ── */
+#error-box {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.error-msg {
+  color: #ef4444;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* ── Learn Phase ── */
+.topic-row {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topic-badge {
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.situation-desc {
+  color: #555;
+  font-size: 12px;
+}
+
+.sentence-card {
+  background: #161616;
+  border: 1px solid #222;
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 12px;
+}
+
+.sentence-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sentence-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.sentence-body {
+  flex: 1;
+}
+
+.sentence-english {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f0f0f0;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  letter-spacing: -0.3px;
+}
+
+.reveal-btn {
+  background: transparent;
+  border: 1px dashed #333;
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #555;
+  font-size: 12px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  font-family: inherit;
+}
+
+.sentence-korean {
+  color: #a0a0a0;
+  font-size: 13px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.tip-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.tip-label {
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.tip-text {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.5;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  width: 100%;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: #fff;
+  cursor: pointer;
+  letter-spacing: -0.3px;
+  transition: opacity 0.2s;
+  font-family: inherit;
+}
+
+.btn-secondary {
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+.btn-outline {
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border-radius: 12px;
+  padding: 14px 0;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-outline:hover,
+.reveal-btn:hover {
+  opacity: 0.85;
+}
+
+/* ── Quiz Phase ── */
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-label {
+  font-size: 12px;
+  color: #666;
+}
+
+.progress-pct {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.progress-track {
+  height: 3px;
+  background: #222;
+  border-radius: 3px;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s;
+}
+
+.question-card {
+  background: #161616;
+  border: 1px solid #222;
+  border-radius: 14px;
+  padding: 28px 22px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.question-hint {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #555;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.question-text {
+  font-size: 20px;
+  font-weight: 800;
+  color: #f0f0f0;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+}
+
+.choice-btn {
+  width: 100%;
+  margin-bottom: 8px;
+  background: #161616;
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 400;
+  color: #d0d0d0;
+  cursor: pointer;
+  transition: all 0.2s;
+  line-height: 1.5;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.choice-btn.correct {
+  font-weight: 700;
+}
+
+.choice-btn.wrong {
+  color: #ef4444;
+  background: #3f0f0f;
+  border: 1.5px solid #ef4444;
+}
+
+.choice-btn.dimmed {
+  color: #3a3a3a;
+}
+
+.choice-alpha {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1e1e1e;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #555;
+  flex-shrink: 0;
+}
+
+.feedback-box {
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.feedback-box.correct {
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+.feedback-box.wrong {
+  background: #3f0f0f;
+  border: 1px solid #5a1a1a;
+  color: #ef4444;
+}
+
+.btn-next {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+/* ── Result Phase ── */
+.result-card {
+  background: #161616;
+  border: 1px solid #222;
+  border-radius: 14px;
+  padding: 36px 24px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.result-emoji {
+  font-size: 56px;
+  margin-bottom: 12px;
+}
+
+.result-score {
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.result-msg {
+  font-size: 14px;
+  color: #666;
+  margin-top: 8px;
+}
+
+.review-item {
+  background: #161616;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.review-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.review-icon.correct {
+  background: #16a34a20;
+  color: #16a34a;
+}
+
+.review-icon.wrong {
+  background: #ef444420;
+  color: #ef4444;
+}
+
+.review-qnum {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.review-answer {
+  font-size: 13px;
+  color: #d0d0d0;
+  line-height: 1.5;
+}
+
+.review-mine {
+  font-size: 12px;
+  color: #ef4444;
+  margin-top: 4px;
+}
+
+/* ── Hidden ── */
+.hidden {
+  display: none !important;
+}
+
+/* ── Keyframes ── */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

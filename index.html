@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Business English</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <div id="header">
+    <div>
+      <div class="header-label">Daily Business English</div>
+      <div class="header-title">오늘의 비즈니스 English</div>
+    </div>
+    <div class="header-date" id="header-date"></div>
+  </div>
+
+  <!-- ── Situation Tabs ── -->
+  <div id="situation-tabs"></div>
+
+  <!-- ── Main Content ── -->
+  <div id="main"></div>
+
+  <!-- ── API Key 설정 (본인 키로 교체) ── -->
+  <script>
+    const API_KEY = "YOUR_ANTHROPIC_API_KEY_HERE";
+  </script>
+  <script src="app.js"></script>
+
+</body>
+</html>
